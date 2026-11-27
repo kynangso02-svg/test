@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nhà Thông Minh Của Em</title>
+</head>
+<body style="text-align:center; font-family:Arial; padding:20px; background:#f4f4f4;">
+  <div style="background:white; border:2px solid #333; border-radius:12px; padding:20px; max-width:350px; margin:auto;">
+    <h2>BẢNG ĐIỀU KHIỂN IOT</h2>
+    <p>Thiết kế bởi: <b>Tên Của Em</b></p>
+    <button style="padding:12px 24px; background:green; color:white; border:none; border-radius:8px; font-size:16px;">BẬT THIẾT BỊ</button>
+    <button style="padding:12px 24px; background:red; color:white; border:none; border-radius:8px; font-size:16px;">TẮT THIẾT BỊ</button>
+  </div>
+</body>
+</html>
